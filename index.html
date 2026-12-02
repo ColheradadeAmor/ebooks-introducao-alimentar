@@ -104,7 +104,9 @@ section{padding:72px 0}
 .covers .c3{left:51%;top:10%;transform:rotate(1.5deg);animation:float 6s ease-in-out -3s infinite}
 .covers .c4{left:76.5%;top:0;transform:rotate(4deg);animation:float 6s ease-in-out -4.5s infinite}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -9px}}
-.badge{position:absolute;z-index:6;right:-2%;bottom:-62px;pointer-events:none;background:var(--coral);color:#fff;font-weight:800;border-radius:50%;width:96px;height:96px;display:grid;place-items:center;text-align:center;font-size:.72rem;line-height:1.15;transform:rotate(-8deg);box-shadow:0 10px 24px -8px rgba(232,98,79,.7)}
+.badge{position:absolute;z-index:6;right:-2%;bottom:-62px;text-decoration:none;cursor:pointer;transition:transform .18s;background:var(--coral);color:#fff;font-weight:800;border-radius:50%;width:96px;height:96px;display:grid;place-items:center;text-align:center;font-size:.72rem;line-height:1.15;transform:rotate(-8deg);box-shadow:0 10px 24px -8px rgba(232,98,79,.7)}
+.badge:hover,.badge:focus-visible{transform:rotate(-8deg) scale(1.08)}
+.badge:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
 .badge b{font-family:'Fraunces',serif;font-size:1.45rem;display:block}
 
 /* stats */
@@ -334,14 +336,14 @@ details p{padding:0 0 20px;color:var(--muted)}
         <a class="btn pulse" data-checkout href="#oferta">Quero meus 4 ebooks agora →</a>
       </div>
       <ul class="ticks">
-        <li>🔒 Compra segura pela Cakto</li>
+        <li>Compra segura pela Cakto</li>
         <li>Chega na hora no seu e-mail</li>
         <li>Leia no celular ou imprima</li>
         <li>Garantia de 7 dias</li>
       </ul>
     </div>
     <div style="min-width:0"><div class="covers" aria-label="Capas dos quatro ebooks">
-      <div class="badge"><span><b>4 em 1</b>kit<br>completo</span></div>
+      <a class="badge" data-checkout href="#oferta" aria-label="Comprar o kit completo com 4 ebooks"><span><b>4 em 1</b>kit<br>completo</span></a>
       <a class="cv c1" href="#paginas" data-f="guia" aria-label="Ver páginas do ebook Guia Visual"><img fetchpriority="high" decoding="async" src="img/guia-capa.webp" alt="Capa do Guia Visual dos Cortes e Preparos Seguros dos Alimentos" width="827" height="1170"><small>Guia Visual</small></a><a class="cv c2" href="#paginas" data-f="papinhas" aria-label="Ver páginas do ebook Papinhas"><img fetchpriority="high" decoding="async" src="img/papinhas-capa.webp" alt="Capa do ebook Papinhas para Bebês" width="827" height="1170"><small>Papinhas</small></a><a class="cv c3" href="#paginas" data-f="lanchinhos" aria-label="Ver páginas do ebook Lanchinhos"><img fetchpriority="high" decoding="async" src="img/lanchinhos-capa.webp" alt="Capa do ebook 30 Lanchinhos para Bebês" width="827" height="1170"><small>Lanchinhos</small></a><a class="cv c4" href="#paginas" data-f="receitas" aria-label="Ver páginas do ebook Receitas da Família"><img fetchpriority="high" decoding="async" src="img/receitas-capa.webp" alt="Capa do ebook Receitas Nutritivas para Toda a Família" width="827" height="1170"><small>Receitas</small></a>
     </div></div>
   </div>
@@ -476,6 +478,21 @@ details p{padding:0 0 20px;color:var(--muted)}
     <p class="note">Guia informativo. Em caso de alergia, histórico familiar ou dúvida, converse com o pediatra do seu bebê.</p>
   </div>
 
+  <div class="wrap cta-row"><a class="btn pulse" data-checkout href="#oferta">Quero os 4 ebooks por R$ 24,99 →</a><p>Pagamento único · acesso por e-mail</p></div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section>
+  <div class="wrap faq-wrap center">
+    <span class="eyebrow">Quem já usa na rotina</span>
+    <h2 style="margin-top:16px">Quem já usa na rotina recomenda</h2>
+    <p class="lead" style="margin-top:14px">Mais de 300 famílias já facilitaram a introdução alimentar com este kit.</p>
+    <div class="t-q" style="text-align:left;margin-top:30px">
+      <div><i>“Eu tinha pavor de dar comida em pedaços. O Guia Visual salvou minha vida porque eu abro a foto do alimento no celular antes de cortar.”</i><span>Camila R., mãe do Theo (7 meses)</span></div>
+      <div><i>“Meu marido falava que a comida ia ficar sem gosto sem sal. Fiz as receitas com temperos naturais e meu bebê raspou o prato.”</i><span>Juliana M., mãe da Laura (8 meses)</span></div>
+      <div><i>“O ebook de receitas da família vale o kit inteiro. Parei de fazer duas panelas diferentes no almoço.”</i><span>Fernanda S., mãe do Davi (10 meses)</span></div>
+    </div>
+  </div>
   <div class="wrap cta-row"><a class="btn pulse" data-checkout href="#oferta">Quero os 4 ebooks por R$ 24,99 →</a><p>Pagamento único · acesso por e-mail</p></div>
 </section>
 
