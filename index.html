@@ -253,6 +253,12 @@ details p{padding:0 0 20px;color:var(--muted)}
 .humano b{display:block;font-family:'Fraunces',Georgia,serif;color:var(--olive);font-size:1.12rem;line-height:1.25;margin-bottom:6px}
 .humano p{margin:0;font-size:.96rem;color:var(--ink)}
 .story h2 .hl{color:var(--coral)}
+.autora{display:flex;gap:12px;align-items:center;margin:0 0 22px;background:#fff;border:2px solid var(--coral);border-radius:18px;padding:12px 16px;box-shadow:var(--shadow)}
+.autora .au-ico{font-size:1.9rem;line-height:1}
+.autora b{display:block;font-family:'Fraunces',Georgia,serif;color:var(--olive);font-size:1.12rem;line-height:1.2}
+.autora b .hl{color:var(--coral)}
+.autora span:not(.au-ico):not(.hl){display:block;margin-top:2px;font-weight:700;font-size:.9rem;color:var(--muted)}
+.hero .mitobox{margin:20px 0 14px}
 /* ---- 3 gerações ---- */
 .gen-strip{background:var(--sage-soft);border-block:1px solid var(--line);padding:14px 0}
 .gen-strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;text-align:center;font-weight:700;color:var(--olive)}
@@ -342,13 +348,14 @@ details p{padding:0 0 20px;color:var(--muted)}
     <div>
       <span class="eyebrow">+300 famílias já atendidas · 4 ebooks em PDF · acesso imediato</span>
       <h1 style="margin-top:18px">Comece a introdução alimentar <em>sem medo de engasgo</em> e sem ficar sem ideias do que cozinhar</h1>
-      <p class="lead">O guia visual e prático feito para mães e pais de primeira viagem: saiba exatamente como cortar cada alimento, o que preparar hoje e o que realmente pode ou não pode antes de 1 ano.</p>
       <a class="mitobox" href="#mitos">
         <span class="mb-tag">Mito ou verdade?</span>
         <b>Abacaxi pode? Morango pode? Ovo? Peixe?</b>
-        <span>Aqui você encontra as respostas sobre os mitos e verdades da introdução alimentar, alimento por alimento.</span>
+        <span>Aqui você encontra as respostas sobre os mitos e verdades da introdução alimentar.</span>
         <em>Ver mitos e verdades ↓</em>
       </a>
+      <div class="autora"><span class="au-ico" aria-hidden="true">🎓</span><div><b>Feito por uma <span class="hl">PEDAGOGA</span> e <span class="hl">MESTRE</span> em Educação</b><span>pela Universidade Federal do Paraná (UFPR)</span></div></div>
+      <p class="lead" style="margin-top:0">O guia visual e prático feito para mães e pais de primeira viagem: saiba exatamente como cortar cada alimento, o que preparar hoje e o que realmente pode ou não pode antes de 1 ano.</p>
       <div class="price-row">
         <div class="price"><small>de</small><s>R$&nbsp;79,99</s><small>por</small><b>R$&nbsp;24,99</b><em>Pagamento único · menos de R$ 6,25 por ebook</em></div>
         <a class="btn pulse" data-checkout href="#oferta">Quero meus 4 ebooks agora →</a>
@@ -358,7 +365,6 @@ details p{padding:0 0 20px;color:var(--muted)}
         <li>Chega na hora no seu e-mail</li>
         <li>Leia no celular ou imprima</li>
         <li>Garantia de 7 dias</li>
-        <li>Feito por pedagoga mestre em Educação (UFPR)</li>
       </ul>
     </div>
     <div style="min-width:0"><div class="covers" aria-label="Capas dos quatro ebooks">
